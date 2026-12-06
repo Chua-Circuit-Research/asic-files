@@ -1,0 +1,7 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1796412662" />
+    <testcase name="test_closed_loop_short_lockstep" classname="chua_top_test" file="/foss/designs/Chua_circuit/test/chua_top_test.py" lineno="67" time="0.023185253143310547" sim_time_ns="1011.001" ratio_time="43605.3466292084" />
+    <testcase name="test_double_scroll_attractor" classname="chua_top_test" file="/foss/designs/Chua_circuit/test/chua_top_test.py" lineno="100" time="6.816730976104736" sim_time_ns="400011.001" ratio_time="58680.766837094256" />
+  </testsuite>
+</testsuites>
